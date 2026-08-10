@@ -1,0 +1,100 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Hacker House Goa brand tokens */
+  --color-hh-green-deep: var(--hh-green-deep);
+  --color-hh-green: var(--hh-green);
+  --color-hh-green-line: var(--hh-green-line);
+  --color-hh-yellow: var(--hh-yellow);
+  --color-hh-yellow-soft: var(--hh-yellow-soft);
+  --color-hh-pink: var(--hh-pink);
+  --color-hh-mint: var(--hh-mint);
+  --color-hh-cream: var(--hh-cream);
+
+  --font-serif: var(--font-display), Georgia, serif;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-deva: var(--font-deva), sans-serif;
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+}
+
+:root {
+  color-scheme: dark;
+
+  --hh-green-deep: #0b3927;
+  --hh-green: #124a34;
+  --hh-green-line: #23624a;
+  --hh-yellow: #f5ce18;
+  --hh-yellow-soft: #f8dd63;
+  --hh-pink: #ec1e7c;
+  --hh-mint: #a6c58a;
+  --hh-cream: #f2ecd9;
+
+  --background: var(--hh-green-deep);
+  --foreground: var(--hh-cream);
+
+  --card: var(--hh-green);
+  --card-foreground: var(--hh-cream);
+
+  --popover: #0f4230;
+  --popover-foreground: var(--hh-cream);
+
+  --primary: var(--hh-yellow);
+  --primary-foreground: var(--hh-green-deep);
+
+  --secondary: var(--hh-green);
+  --secondary-foreground: var(--hh-cream);
+
+  --muted: #10432f;
+  --muted-foreground: #9db89f;
+
+  --accent: var(--hh-pink);
+  --accent-foreground: #ffffff;
+
+  --destructive: oklch(0.63 0.21 25);
+
+  --border: var(--hh-green-line);
+  --input: #0f4230;
+  --ring: var(--hh-yellow);
+
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
